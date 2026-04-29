@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Cart</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f5f6f8;
+        color: #222;
+      }
+
+      .container {
+        max-width: 900px;
+        margin: 40px auto;
+        padding: 0 16px;
+      }
+
+      h1 {
+        margin: 0 0 20px;
+        text-align: center;
+      }
+
+      .list-products {
+        display: grid;
+        gap: 14px;
+      }
+
+      .card {
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        overflow: hidden;
+      }
+
+      .card-body {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px;
+        gap: 12px;
+      }
+
+      .product-name {
+        font-weight: 700;
+        min-width: 150px;
+      }
+
+      .unit-price {
+        min-width: 70px;
+        text-align: right;
+      }
+
+      .quantity-controls {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .quantity {
+        min-width: 24px;
+        text-align: center;
+        font-weight: 700;
+      }
+
+      .icon-btn {
+        cursor: pointer;
+        font-size: 1.2rem;
+        color: #5c5c5c;
+      }
+
+      .icon-btn:hover {
+        color: #111;
+      }
+
+      .fa-trash-alt:hover {
+        color: #dc3545;
+      }
+
+      .fa-heart.liked {
+        color: red;
+      }
+
+      .total-row {
+        margin-top: 18px;
+        padding: 16px;
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        display: flex;
+        justify-content: space-between;
+        font-size: 1.1rem;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>My Shopping Cart</h1>
+
+      <div class="list-products">
+        <div class="card">
+          <div class="card-body">
+            <div class="product-name">Baskets</div>
+            <div class="unit-price">100 $</div>
+
+            <div class="quantity-controls">
+              <i class="fas fa-minus-circle icon-btn"></i>
+              <span class="quantity">1</span>
+              <i class="fas fa-plus-circle icon-btn"></i>
+            </div>
+
+            <i class="fas fa-trash-alt icon-btn"></i>
+            <i class="fas fa-heart icon-btn"></i>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-body">
+            <div class="product-name">Socks</div>
+            <div class="unit-price">20 $</div>
+
+            <div class="quantity-controls">
+              <i class="fas fa-minus-circle icon-btn"></i>
+              <span class="quantity">1</span>
+              <i class="fas fa-plus-circle icon-btn"></i>
+            </div>
+
+            <i class="fas fa-trash-alt icon-btn"></i>
+            <i class="fas fa-heart icon-btn"></i>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-body">
+            <div class="product-name">Bag</div>
+            <div class="unit-price">50 $</div>
+
+            <div class="quantity-controls">
+              <i class="fas fa-minus-circle icon-btn"></i>
+              <span class="quantity">1</span>
+              <i class="fas fa-plus-circle icon-btn"></i>
+            </div>
+
+            <i class="fas fa-trash-alt icon-btn"></i>
+            <i class="fas fa-heart icon-btn"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="total-row">
+        <span>Total:</span>
+        <span class="total">170 $</span>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
